@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sea-blue: #0891B2;
+  --color-sand: #F3EFE0;
+  --color-gold: #C5A059;
+  --color-charcoal: #1F2937;
+  --font-primary: "Cormorant Garamond", serif;
+  --font-secondary: "Arapey", serif;
+}
+
+@keyframes aurora {
+  from {
+    background-position: 50% 50%, 50% 50%;
+  }
+  to {
+    background-position: 350% 50%, 350% 50%;
+  }
+}
+
+.animate-aurora {
+  animation: aurora 60s linear infinite;
+}
+
+body {
+  font-family: var(--font-secondary);
+  color: var(--color-charcoal);
+  background-color: #ffffff;
+}
+
+h1, h2, h3, h4, h5, h6, .font-primary {
+  font-family: var(--font-primary);
+}
